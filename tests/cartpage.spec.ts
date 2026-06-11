@@ -33,6 +33,7 @@ test.describe('cartpage validation', () => {
         await expect((await ui).cartTitle).toBeVisible()
         expect((await ui).shpoingcart).toBeVisible()
         expect(((await ui).checkout)).toBeVisible()
+        // expect
 
     })
 
