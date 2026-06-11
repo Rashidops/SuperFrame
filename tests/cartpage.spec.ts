@@ -81,7 +81,13 @@ test.describe('cartpage validation', () => {
 
     })
 
-    test("Vlaidate remove products functionlaity", async ({ page }) => {
+    test("Vlaidate remove products functionlaity 2", async ({ page }) => {
+
+            const getspecficproductsDetails = await productsPage.addSpecificProductsToCart(productsToCart);
+            await productsPage.addSpecificProductsToCart(productsToCart);
+            await productsPage.clickoncartLink();
+            const   cartProducts = await cartPage.getCartProducts();
+            expect(cartProducts).toEqual(getspecficproductsDetails);
 
     })
 
